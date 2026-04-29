@@ -14,9 +14,13 @@ const ButtonStories = {
       control: { type: "select" },
       options: ["xlarge", "large", "medium", "small"], // ← 여기로 이동
     },
-    type: {
-      control: { type: "select" },
-      options: ["primary", "secondary", "text", "danger"], // ← 여기로 이동
+  },
+  parameters: {
+    // ✅ 코드 블록을 Docs 탭에서 보여줌
+    docs: {
+      source: {
+        type: "code", // 실제 소스코드 표시
+      },
     },
   },
 };
@@ -28,6 +32,14 @@ export const Primary = {
     children: "신규등록",
     size: "xlarge",
     type: "primary",
+  },
+  parameters: {
+    docs: {
+      // ✅ 각 Story마다 보여줄 커스텀 코드 직접 지정 가능
+      source: {
+        code: `<Button size="xlarge" type="primary">신규등록</Button>`,
+      },
+    },
   },
 };
 

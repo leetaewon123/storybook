@@ -16,11 +16,13 @@
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
-    "test": "chromatic --project-token=your_project_token",
+    "test": "chromatic --project-token=",
     "eject": "react-scripts eject",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build"
   },
+  "homepage": ".",
+  "type": "module",
   "eslintConfig": {
     "extends": [
       "react-app",
